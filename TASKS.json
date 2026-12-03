@@ -1,0 +1,47 @@
+{
+  "schema": "biolama.tasks/v1",
+  "app": "gbots1-status-monitor",
+  "title": "GbotS1 \u00b7 Status Monitor",
+  "tagline": "A strictly read-only observer that turns multi-host job status into a live status board.",
+  "ollama": "http://127.0.0.1:11434",
+  "license": "MIT",
+  "steps": [
+    {
+      "id": "step-01",
+      "title": "Enumerate hosts",
+      "detail": "List every host with reachability, free disk and load."
+    },
+    {
+      "id": "step-02",
+      "title": "Enumerate jobs",
+      "detail": "List running, finished and failed jobs per host."
+    },
+    {
+      "id": "step-03",
+      "title": "Check thresholds",
+      "detail": "Flag disk below floor, stale heartbeats, and failed jobs."
+    },
+    {
+      "id": "step-04",
+      "title": "Render the board",
+      "detail": "Produce a status board: one card per host, one row per job."
+    },
+    {
+      "id": "step-05",
+      "title": "Hand off",
+      "detail": "Send flags to the executor lane; the monitor itself changes nothing."
+    }
+  ],
+  "open_tasks": [
+    {
+      "id": "oss-01",
+      "title": "Gather first peer-review feedback via Issues",
+      "status": "open"
+    },
+    {
+      "id": "oss-02",
+      "title": "Add a runnable reference implementation",
+      "status": "open"
+    }
+  ]
+}
